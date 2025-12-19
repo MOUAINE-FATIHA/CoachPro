@@ -10,10 +10,9 @@
 <header class="navbar">
   <div class="logo">CoachPro</div>
   <nav>
-    <a href="#">Accueil</a>
+    <a href="index.php">Accueil</a>
     <a href="#">Coachs</a>
     <a href="#">À propos</a>
-    <a href="#">Contact</a>
   </nav>
   <a href="login.php" class="btn-nav">Connexion</a>
 </header>
